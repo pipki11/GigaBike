@@ -40,6 +40,7 @@ export const ICONS: Record<string, string> = {
   external: "M7 17 17 7m0 0H8m9 0v9",
   grid: "M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z",
   user: "M20 21a8 8 0 1 0-16 0M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z",
+  facebook: "M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2Z",
 };
 
 export interface IconProps extends Omit<SVGProps<SVGSVGElement>, "name"> {
