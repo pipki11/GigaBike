@@ -47,6 +47,17 @@ export async function Footer({
               >
                 <Icon name="chat" />
               </a>
+              {shop.facebook ? (
+                <a
+                  className="ftr-soc"
+                  href={`https://www.facebook.com/${shop.facebook}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Facebook"
+                >
+                  <Icon name="facebook" />
+                </a>
+              ) : null}
               <a className="ftr-soc" href={`mailto:${shop.email}`}>
                 <Icon name="mail" />
               </a>
